@@ -1,0 +1,12 @@
+/* 优化中文显示字体回退，同时保留 Fira Code 等宽终端风格 */
+body {
+  font-family: "Fira Code", Monaco, Consolas, "Ubuntu Mono", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", monospace;
+}
+
+/* 如需更换配色，可前往 https://panr.github.io/terminal-css/ 生成并覆盖以下变量
+:root {
+  --background: #1a170f;
+  --foreground: #eceae5;
+  --accent: #eec35e;
+}
+*/
